@@ -21,13 +21,14 @@
 title: mitchspano.com
 email: mitchspano@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  A personal blog site made to share developer content
+  Mitch Spano builds AI products and developer tools. Writing on machine
+  learning, developer experience, testing, and DevOps.
 baseurl: "" # the subpath of your site, e.g. /blog
 permalink: /blog/:title
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://www.mitchspano.com" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: mitchspano
 github_username: mitchspano
-logo: "/images/avatar-circle.png"
+# logo: "/images/headshot-avatar.jpg"
 # Build settings
 theme: minima
 plugins:
@@ -54,7 +55,13 @@ plugins:
 #   - vendor/gems/
 #   - vendor/ruby/
 header_pages:
-  - arrive-on-time.md
   - about.md
   - blog/index.md
   - resume.md
+
+# Default social preview image (used by jekyll-seo-tag for og:image)
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /images/Presenting_at_Google.jpeg
